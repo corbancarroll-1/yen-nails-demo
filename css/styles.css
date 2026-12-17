@@ -160,3 +160,9 @@ h3{font-family:var(--font-t);font-weight:700;font-size:1.1rem}
   .sw-grid p:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.18)}
 }
 @media (max-width:560px){.perks{grid-template-columns:1fr}.bottles{height:220px}}
+
+.hero-photo{margin:0;position:relative;padding:0 0 3rem 3rem}
+.hero-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 24px 24px}
+.hero-photo .inset{position:absolute;left:0;bottom:0;width:42%;border-radius:20px;border:6px solid var(--bg);aspect-ratio:3/4}
+.pano{grid-column:1/-1;margin:0}.pano img{width:100%;border-radius:24px;aspect-ratio:1040/313;object-fit:cover}
+@media (max-width:900px){.hero-photo{max-width:420px}}

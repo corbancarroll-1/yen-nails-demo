@@ -9,10 +9,10 @@ Demo website concept for **Yen Nails N Spa**, 609 E University Ave Ste 100, Geor
 - Reviews say "call ahead": walk-ins note and live open/closed status (closed Tuesdays).
 
 ## Look
-Polish bottles: Gloock + Karla, porcelain, deep plum, polish pinks and jewel tones. Animated polish-bottle hero.
+Polish bottles: Gloock + Karla, porcelain, deep plum, polish pinks and jewel tones. Arched salon photo hero.
 
 ## Photos
-None yet (Chrome went offline). Bottles are a `PHOTO SLOT` for real nail-art photos.
+Salon interior, panorama and a gel manicure from the public Google Maps listing. Swap for the owner's own or get permission before launch.
 
 ## To confirm (marked * on the site)
 - **All prices** (placeholders); 10+ years; complimentary drink; walk-in policy; how bookings get confirmed.
